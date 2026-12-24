@@ -22,4 +22,4 @@ To change the email or WhatsApp number, search for them in `index.html` and `scr
 
 Then open http://localhost:8000. The form does not work when the file is opened directly from disk.
 
-The link preview tags in `index.html` assume the site lives at https://skyeratech.com/.
+The link preview tags in `index.html` assume the site lives at https://www.skyeratech.com/.
